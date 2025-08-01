@@ -1,0 +1,17 @@
+# Day-1 | 1/8/25  
+LeetCode 58. Length of Last Word (Easy)
+
+---
+
+## 🎯 Problem in one line  
+Return the **length of the last word** in a string that may contain leading/trailing/multiple spaces.
+
+---
+
+## ✅ O(n) One-Pass Solution (trim + split)
+
+```python
+class Solution:
+    def lengthOfLastWord(self, s: str) -> int:
+        # split on any amount of whitespace
+        return len(s.split()[-1])
