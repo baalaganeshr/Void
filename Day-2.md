@@ -1,5 +1,33 @@
 # 🚀 TODAY'S OUTCOME – WHAT WE ACCOMPLISHED
 
+
+
+# Day-2 | 2/8/25  
+LeetCode 14. Longest Common Prefix (Easy)
+
+---
+
+## 🎯 Problem in one line  
+Return the **longest string prefix** shared by **all** strings in the array.
+
+---
+
+## ✅ Horizontal Scanning O(S) Solution
+
+```python
+class Solution:
+    def longestCommonPrefix(self, strs: list[str]) -> str:
+        if not strs:
+            return ""
+        prefix = strs[0]
+        for s in strs[1:]:
+            # shrink prefix until it matches the start of s
+            while not s.startswith(prefix):
+                prefix = prefix[:-1]
+                if not prefix:
+                    return ""
+        return prefix
+```
 ## ✅ MAJOR DECISIONS MADE
 
 | # | Decision | Details |
